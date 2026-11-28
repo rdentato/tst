@@ -1,7 +1,7 @@
 <div align="center">
   <img height="150" src="https://github.com/rdentato/tst/assets/48629/248f5856-13bd-4e35-8d9f-0b74a0ecb010" alt="TST Logo">
   
-  # TST - Simple C Testing Framework
+  # TST - A Simple C Testing Framework
   
   [![Version](https://img.shields.io/badge/version-0.8.1--beta-blue.svg)](https://github.com/rdentato/tst/releases)
   [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
