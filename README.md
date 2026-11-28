@@ -360,16 +360,15 @@ gcc -o t2h t2h.c -lm
 | [Programmer's Manual](docs/prog_manual.md) | Comprehensive guide with tutorials and examples |
 | [Reference Manual](docs/ref_manual.md) | Complete API reference for tst.h, tst.sh, and t2h |
 | [Tutorial](tutorial/README.md) | Step-by-step introduction to TST features |
-| [Design Documents](docs/design/) | Architecture and implementation details |
 
 ### Key Concepts
 
 - **Test Suite**: Top-level container (one per source file)
 - **Test Case**: Group of related checks with partial results
 - **Test Section**: Isolated subsection with setup/teardown
-- **Assertions**: `tstcheck` (continue), `tstassert` (abort), `tstexpect` (silent)
+- **Assertions**: `tstcheck` (continue), `tstassert` (abort), `tstexpect` (silent on pass tests)
 - **Tags**: Runtime filters for selective test execution
-- **Data-Driven**: Arrays named `tstdata` for parameterized tests
+- **Data-Driven**: Array named `tstdata` for parameterized tests
 
 ### API Cheat Sheet
 
